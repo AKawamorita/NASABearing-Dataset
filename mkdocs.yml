@@ -1,0 +1,21 @@
+site_name: Bearing Monitoring System
+theme:
+  name: material
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src] 
+  - mkdocs-jupyter  
+
+nav:
+  - Home: index.md  
+  - Processamento de Dados: dataprocess.md
+  - Extração de Características: refTec.md
+  - Gerenciamento de Arquivos: arquivos.md
+  - Baseline: baseline.md
+  - Modelagem XGBoost: modelXGB.md
+  - Visualização de Gráficos: modelGraph.md
+  - Referência do Código: api.md
