@@ -1,0 +1,198 @@
+Folder PATH listing for volume D
+Volume serial number is A463-A7B6
+D:.
+¦   .gitignore
+¦   LICENSE
+¦   mapa.txt
+¦   mkdocs.yml
+¦   README.md
+¦   requirements.txt
+¦   
++---data
+¦   +---processed
+¦   ¦       bearing_dataset.csv
+¦   ¦       
+¦   +---raw  
+¦   ¦       bearing_dataset.csv               
++---docs
+¦   ¦   api.md
+¦   ¦   arquivos.md
+¦   ¦   baseline.md
+¦   ¦   dataprocess.md
+¦   ¦   index.md
+¦   ¦   index.rar
+¦   ¦   modelGraph.md
+¦   ¦   modelXGB.md
+¦   ¦   refTec.md
+¦   ¦   
+¦   +---img
+¦   ¦       logo.png
+¦   ¦       
+¦   +---pdf
+¦           ReadmeDocumentforIMSBearingData.pdf
+¦           
++---models
+¦   ¦   model_xgb.pkl
+¦   ¦   
+¦   +---baseline
+¦   +---metrics
+¦   +---tuned
+¦           best_xgb_params.json
+¦           
++---notebooks
+¦       NasaBearingDataset.ipynb
+¦       
++---reports
++---site
+¦   ¦   404.html
+¦   ¦   index.html
+¦   ¦   index.rar
+¦   ¦   objects.inv
+¦   ¦   sitemap.xml
+¦   ¦   sitemap.xml.gz
+¦   ¦   
+¦   +---api
+¦   ¦       index.html
+¦   ¦       
+¦   +---arquivos
+¦   ¦       index.html
+¦   ¦       
+¦   +---assets
+¦   ¦   ¦   _mkdocstrings.css
+¦   ¦   ¦   
+¦   ¦   +---images
+¦   ¦   ¦       favicon.png
+¦   ¦   ¦       
+¦   ¦   +---javascripts
+¦   ¦   ¦   ¦   bundle.56dfad97.min.js
+¦   ¦   ¦   ¦   bundle.56dfad97.min.js.map
+¦   ¦   ¦   ¦   
+¦   ¦   ¦   +---lunr
+¦   ¦   ¦   ¦   ¦   tinyseg.js
+¦   ¦   ¦   ¦   ¦   wordcut.js
+¦   ¦   ¦   ¦   ¦   
+¦   ¦   ¦   ¦   +---min
+¦   ¦   ¦   ¦           lunr.ar.min.js
+¦   ¦   ¦   ¦           lunr.da.min.js
+¦   ¦   ¦   ¦           lunr.de.min.js
+¦   ¦   ¦   ¦           lunr.du.min.js
+¦   ¦   ¦   ¦           lunr.el.min.js
+¦   ¦   ¦   ¦           lunr.es.min.js
+¦   ¦   ¦   ¦           lunr.fi.min.js
+¦   ¦   ¦   ¦           lunr.fr.min.js
+¦   ¦   ¦   ¦           lunr.he.min.js
+¦   ¦   ¦   ¦           lunr.hi.min.js
+¦   ¦   ¦   ¦           lunr.hu.min.js
+¦   ¦   ¦   ¦           lunr.hy.min.js
+¦   ¦   ¦   ¦           lunr.it.min.js
+¦   ¦   ¦   ¦           lunr.ja.min.js
+¦   ¦   ¦   ¦           lunr.jp.min.js
+¦   ¦   ¦   ¦           lunr.kn.min.js
+¦   ¦   ¦   ¦           lunr.ko.min.js
+¦   ¦   ¦   ¦           lunr.multi.min.js
+¦   ¦   ¦   ¦           lunr.nl.min.js
+¦   ¦   ¦   ¦           lunr.no.min.js
+¦   ¦   ¦   ¦           lunr.pt.min.js
+¦   ¦   ¦   ¦           lunr.ro.min.js
+¦   ¦   ¦   ¦           lunr.ru.min.js
+¦   ¦   ¦   ¦           lunr.sa.min.js
+¦   ¦   ¦   ¦           lunr.stemmer.support.min.js
+¦   ¦   ¦   ¦           lunr.sv.min.js
+¦   ¦   ¦   ¦           lunr.ta.min.js
+¦   ¦   ¦   ¦           lunr.te.min.js
+¦   ¦   ¦   ¦           lunr.th.min.js
+¦   ¦   ¦   ¦           lunr.tr.min.js
+¦   ¦   ¦   ¦           lunr.vi.min.js
+¦   ¦   ¦   ¦           lunr.zh.min.js
+¦   ¦   ¦   ¦           
+¦   ¦   ¦   +---workers
+¦   ¦   ¦           search.07f07601.min.js
+¦   ¦   ¦           search.07f07601.min.js.map
+¦   ¦   ¦           
+¦   ¦   +---stylesheets
+¦   ¦           main.35f28582.min.css
+¦   ¦           main.35f28582.min.css.map
+¦   ¦           palette.06af60db.min.css
+¦   ¦           palette.06af60db.min.css.map
+¦   ¦           
+¦   +---baseline
+¦   ¦       index.html
+¦   ¦       
+¦   +---dataprocess
+¦   ¦       index.html
+¦   ¦       
+¦   +---img
+¦   ¦       logo.png
+¦   ¦       
+¦   +---modelGraph
+¦   ¦       index.html
+¦   ¦       
+¦   +---modelXGB
+¦   ¦       index.html
+¦   ¦       
+¦   +---pdf
+¦   ¦       ReadmeDocumentforIMSBearingData.pdf
+¦   ¦       
+¦   +---refTec
+¦   ¦       index.html
+¦   ¦       
+¦   +---search
+¦           search_index.json
+¦           
++---src
+¦   ¦   features.py
+¦   ¦   
+¦   +---config
+¦   ¦   ¦   config.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           config.cpython-312.pyc
+¦   ¦           
+¦   +---dataProcessing
+¦   ¦   ¦   dataPreprocess.py
+¦   ¦   ¦   dataValidators.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           dataPreprocess.cpython-312.pyc
+¦   ¦           
+¦   +---loaders
+¦   ¦   ¦   csv_loader.py
+¦   ¦   ¦   text_loader.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           text_loader.cpython-312.pyc
+¦   ¦           
+¦   +---models
+¦   ¦   ¦   evaluate.py
+¦   ¦   ¦   predict.py
+¦   ¦   ¦   train_baseline.py
+¦   ¦   ¦   train_xgb.py
+¦   ¦   ¦   tune_xgb.py
+¦   ¦   ¦   utils_model.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           train_baseline.cpython-312.pyc
+¦   ¦           train_xgb.cpython-312.pyc
+¦   ¦           tune_xgb.cpython-312.pyc
+¦   ¦           
+¦   +---pipelines
+¦   ¦       run_full_pipeline.py
+¦   ¦       run_train_baseline.py
+¦   ¦       run_tuning_xgb.py
+¦   ¦       
+¦   +---repository
+¦   ¦       base_repository.py
+¦   ¦       mysql_repository.py
+¦   ¦       
+¦   +---visualization
+¦   ¦   ¦   graph_plots.py
+¦   ¦   ¦   
+¦   ¦   +---__pycache__
+¦   ¦           graph_plots.cpython-312.pyc
+¦   ¦           
+¦   +---__pycache__
+¦           features.cpython-312.pyc
+¦           kurtosis.cpython-312.pyc
+¦           load_data.cpython-312.pyc
+¦           
++---_venv

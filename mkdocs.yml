@@ -1,17 +1,22 @@
 site_name: Bearing Monitoring System
 theme:
   name: material
-
 plugins:
   - search
   - mkdocstrings:
       handlers:
         python:
-          paths: [src] 
-  - mkdocs-jupyter  
+          # Use the project root as import base because api.md references:
+          # ::: src.dataProcessing.dataPreprocess.DataProcessor
+          paths:
+            - .
+          options:
+            show_source: true
+            docstring_style: google
+  - mkdocs-jupyter
 
 nav:
-  - Home: index.md  
+  - Home: index.md
   - Processamento de Dados: dataprocess.md
   - Extração de Características: refTec.md
   - Gerenciamento de Arquivos: arquivos.md
@@ -19,3 +24,4 @@ nav:
   - Modelagem XGBoost: modelXGB.md
   - Visualização de Gráficos: modelGraph.md
   - Referência do Código: api.md
+
